@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diálogo con Lamar</title>
+    <link rel="stylesheet" href="css/dialogue.css">
+</head>
+<body>
+    <div id="dialogue-container" class="hidden">
+        <div id="chat-container">
+            <!-- Los mensajes se agregarán aquí dinámicamente -->
+        </div>
+        
+        <div id="controls">
+            <button id="mic-button" class="mic-button" onclick="toggleSpeechRecognition()">
+                🎤 Hablar
+            </button>
+            <div id="status">Presiona el botón para hablar con Lamar</div>
+        </div>
+    </div>
+    
+    <script>
+        // Hacer las funciones accesibles globalmente
+        function toggleSpeechRecognition() {
+            window.toggleSpeechRecognition();
+        }
+    </script>
+    <script src="js/dialogue.js"></script>
+</body>
+</html>
